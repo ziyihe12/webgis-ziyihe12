@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+content="width=device-width,initial-scale=1.0"
+    <title>Tempe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- header contains the app title and navigation -->
+    <header>
+        <div class="brand">
+            <img src="logo.svg" alt="Map pin logo">
+        <h1>Tempe Cooling Map</h1>
+    <nav>
+        <a href="#">Map</a>
+        <a href="#">About</a>
+    </nav>
+</header>
+<main>
+    <aside class="sidebar">
+        <h2>Map Layers</h2>
+    <label>
+        <input type="checkbox" checked>
+        Cooling centers
+    </label>
+    <label>
+        <input type="checkbox" checked>
+        Shade structures
+    </label>
+    <label>
+        <input type="checkbox" checked>
+        Bus stops
+    </label>
+    <h2>Data Sources</h2>
+    <u1>
+        <li>
+            <a href="https://www.openstreetmap.org/"
+            target="_blank">
+            openstreetmap
+        </a>
+        </li>
+    </u1>
+    </aside>
+    <div class="map-wrapper">
+        <div id="map">
+            <iframe 
+            src="<iframe width="425" height="350" src="https://www.openstreetmap.org/export/embed?bbox=-112.41176605224611%2C33.184111395518634%2C-111.62143707275392%2C33.53366813868984&amp;layer=mapnik" style="border: 1px solid black"></iframe><br/><small><a href="https://www.openstreetmap.org/#map=12/33.3591/-112.0166">View Larger Map</a></small>" >
+            </iframe>
+        </div>
+        <button class="map-control">Locate me</button>
+    </div>
+</main>
+<footer>
+    <p>GIS494|WebGIS Classwork02</p>
+</footer>
+</body>
+</html>
