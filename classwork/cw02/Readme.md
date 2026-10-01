@@ -1,4 +1,5 @@
 ## Classwork 02: HTML and CSS
 ### Ziyi He
-Captured a live web map's net work traffic in DevTools: one pan, one interaction, and one request URL dissected.
-Drew the app's architecture from the domains in may HAR file, then inferred its client type (thin or thick) and deployment model.
+I created a responsive “Tempe Cooling Map” webpage.
+Removing “height: 100%” from the “#map” selector has the greatest impact on the map, because the map can no longer fill the entire height.
+This causes the embedded map to shrink, and the page layout no longer displays correctly.
