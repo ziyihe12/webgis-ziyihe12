@@ -1,4 +1,4 @@
-## Classwork 01: Architecture Teardown
+## Classwork 05: Shade Finder Gets Its Map
 ### Ziyi He
-Captured a live web map's net work traffic in DevTools: one pan, one interaction, and one request URL dissected.
-Drew the app's architecture from the domains in may HAR file, then inferred its client type (thin or thick) and deployment model.
+I used Leaflet to create an interactive map that displays summer recreation centers, water stations, transit stations, and population distributions across various cities in the Phoenix area.
+The map supports features such as layer toggling, user location, and pop-up windows with location information.

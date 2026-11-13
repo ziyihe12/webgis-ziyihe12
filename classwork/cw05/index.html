@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tempe Cooling Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <!-- header contains the app title and navigation -->
+    <header>
+        <div class="brand">
+            <img src="logo.svg" alt="Map pin logo">
+        <h1>Tempe Cooling Map</h1>
+    <nav>
+        <a href="#">Map</a>
+        <a href="#">About</a>
+    </nav>
+</header>
+<main>
+    <aside class="sidebar">
+        <h2>Map Layers</h2>
+        <label>
+            <input type="checkbox" data-layer="centers" checked> Cooling centers
+        </label>
+        <label>
+            <input type="checkbox" data-layer="hydration">
+            Hydration stations
+        </label>
+        <label>
+            <input type="checkbox" data-layer="stops">
+            Rail stops
+        </label>
+        <label>
+            <input type="checkbox" data-layer="cities">
+            Cities
+        </label>
+        <p id="selected"></p>
+    </aside>
+    <h2>Data Sources</h2>
+    <u1>
+        <li>
+            <a href="https://www.openstreetmap.org/"
+            target="_blank">
+            openstreetmap
+        </a>
+        </li>
+    </u1>
+    </aside>
+    <div class="map-wrapper">
+        <div id="map"></div>
+        <button id="locate" class="map-control">Locate me</button>
+    </div>
+</main>
+<footer>
+    <p>GIS494|WebGIS Classwork02</p>
+</footer>
+</body>
+</html>
