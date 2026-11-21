@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mexico City Education Map</title>
+
+    <!-- Make the map fill the browser window and remove the default page margins. -->
+    <style>
+        html, body, arcgis-map {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+
+    <!-- Load Calcite to style the map controls. -->
+    <script type="module" src="https://js.arcgis.com/calcite-components/3.3.3/calcite.esm.js"></script>
+
+    <!-- Load version 4.34 of the ArcGIS Maps SDK for JavaScript. -->
+    <script src="https://js.arcgis.com/4.34/"></script>
+
+    <!-- Register the map, zoom, and legend components used below. -->
+    <script type="module" src="https://js.arcgis.com/4.34/map-components/"></script>
+</head>
+<body>
+    <!-- item-id loads the public education map of Mexico, and basemap selects the light gray background.
+         center sets the longitude and latitude of Mexico City, and zoom sets the starting level to 8. -->
+    <arcgis-map
+        item-id="10f5128431d44f9180d9936834100ac5"
+        basemap="gray-vector"
+        center="-99.17, 19.4"
+        zoom="8">
+
+        <!-- Place the zoom buttons in the upper-left corner of the map. -->
+        <arcgis-zoom slot="top-left"></arcgis-zoom>
+
+        <!-- Show a card legend in the lower-left corner to explain the education categories. -->
+        <arcgis-legend legend-style="card" slot="bottom-left"></arcgis-legend>
+    </arcgis-map>
+
+    <!-- Import the SDK configuration. The public map can load with the API key line commented out. -->
+    <script type="module">
+        const esriConfig = await $arcgis.import("@arcgis/core/config.js");
+        // esriConfig.apiKey = "YOUR_API_KEY";
+    </script>
+</body>
+</html>
