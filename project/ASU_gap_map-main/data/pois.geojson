@@ -1,0 +1,1952 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93435132972166,
+     33.41769226027109
+    ]
+   },
+   "properties": {
+    "id": "dining_000_burgerking",
+    "name": "Burger King",
+    "category": "food",
+    "building_id": "MU",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "07:00",
+       "21:00"
+      ]
+     ],
+     "tue": [
+      [
+       "07:00",
+       "21:00"
+      ]
+     ],
+     "wed": [
+      [
+       "07:00",
+       "21:00"
+      ]
+     ],
+     "thu": [
+      [
+       "07:00",
+       "21:00"
+      ]
+     ],
+     "fri": [
+      [
+       "07:00",
+       "21:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "16:00"
+      ]
+     ],
+     "sun": [
+      [
+       "10:00",
+       "16:00"
+      ]
+     ]
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93435132972166,
+     33.41769226027109
+    ]
+   },
+   "properties": {
+    "id": "dining_001_chickfila",
+    "name": "Chick-fil-A",
+    "category": "food",
+    "building_id": "MU",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "07:30",
+       "21:00"
+      ]
+     ],
+     "tue": [
+      [
+       "07:30",
+       "21:00"
+      ]
+     ],
+     "wed": [
+      [
+       "07:30",
+       "21:00"
+      ]
+     ],
+     "thu": [
+      [
+       "07:30",
+       "21:00"
+      ]
+     ],
+     "fri": [
+      [
+       "07:30",
+       "21:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:30",
+       "19:00"
+      ]
+     ],
+     "sun": []
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93435132972166,
+     33.41769226027109
+    ]
+   },
+   "properties": {
+    "id": "dining_002_qdoba",
+    "name": "Qdoba",
+    "category": "food",
+    "building_id": "MU",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "10:00",
+       "20:00"
+      ]
+     ],
+     "tue": [
+      [
+       "10:00",
+       "20:00"
+      ]
+     ],
+     "wed": [
+      [
+       "10:00",
+       "20:00"
+      ]
+     ],
+     "thu": [
+      [
+       "10:00",
+       "20:00"
+      ]
+     ],
+     "fri": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "17:00"
+      ]
+     ],
+     "sun": [
+      [
+       "10:00",
+       "17:00"
+      ]
+     ]
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93435132972166,
+     33.41769226027109
+    ]
+   },
+   "properties": {
+    "id": "dining_003_subway",
+    "name": "Subway",
+    "category": "food",
+    "building_id": "MU",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "tue": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "17:00"
+      ]
+     ],
+     "sun": [
+      [
+       "10:00",
+       "17:00"
+      ]
+     ]
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93435132972166,
+     33.41769226027109
+    ]
+   },
+   "properties": {
+    "id": "dining_004_bentosushi",
+    "name": "Bento Sushi",
+    "category": "food",
+    "building_id": "MU",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "10:00",
+       "17:00"
+      ]
+     ],
+     "tue": [
+      [
+       "10:00",
+       "17:00"
+      ]
+     ],
+     "wed": [
+      [
+       "10:00",
+       "17:00"
+      ]
+     ],
+     "thu": [
+      [
+       "10:00",
+       "17:00"
+      ]
+     ],
+     "fri": [
+      [
+       "10:00",
+       "14:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93435132972166,
+     33.41769226027109
+    ]
+   },
+   "properties": {
+    "id": "dining_005_choolaah",
+    "name": "Choolaah",
+    "category": "food",
+    "building_id": "MU",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "tue": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "10:00",
+       "16:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93435132972166,
+     33.41769226027109
+    ]
+   },
+   "properties": {
+    "id": "dining_006_engrained",
+    "name": "Engrained",
+    "category": "food",
+    "building_id": "MU",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "11:00",
+       "15:00"
+      ]
+     ],
+     "tue": [
+      [
+       "11:00",
+       "15:00"
+      ]
+     ],
+     "wed": [
+      [
+       "11:00",
+       "15:00"
+      ]
+     ],
+     "thu": [
+      [
+       "11:00",
+       "15:00"
+      ]
+     ],
+     "fri": [
+      [
+       "11:00",
+       "14:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93435132972166,
+     33.41769226027109
+    ]
+   },
+   "properties": {
+    "id": "dining_007_localrestaurantrow",
+    "name": "Local Restaurant Row",
+    "category": "food",
+    "building_id": "MU",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "10:30",
+       "17:00"
+      ]
+     ],
+     "tue": [
+      [
+       "10:30",
+       "17:00"
+      ]
+     ],
+     "wed": [
+      [
+       "10:30",
+       "17:00"
+      ]
+     ],
+     "thu": [
+      [
+       "10:30",
+       "17:00"
+      ]
+     ],
+     "fri": [
+      [
+       "10:30",
+       "14:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93435132972166,
+     33.41769226027109
+    ]
+   },
+   "properties": {
+    "id": "dining_008_paninicafe",
+    "name": "Panini Café",
+    "category": "coffee",
+    "building_id": "MU",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "10:00",
+       "21:00"
+      ]
+     ],
+     "tue": [
+      [
+       "10:00",
+       "21:00"
+      ]
+     ],
+     "wed": [
+      [
+       "10:00",
+       "21:00"
+      ]
+     ],
+     "thu": [
+      [
+       "10:00",
+       "21:00"
+      ]
+     ],
+     "fri": [
+      [
+       "10:00",
+       "19:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93435132972166,
+     33.41769226027109
+    ]
+   },
+   "properties": {
+    "id": "dining_009_starbucks",
+    "name": "Starbucks",
+    "category": "coffee",
+    "building_id": "MU",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "06:30",
+       "22:00"
+      ]
+     ],
+     "tue": [
+      [
+       "06:30",
+       "22:00"
+      ]
+     ],
+     "wed": [
+      [
+       "06:30",
+       "22:00"
+      ]
+     ],
+     "thu": [
+      [
+       "06:30",
+       "22:00"
+      ]
+     ],
+     "fri": [
+      [
+       "06:30",
+       "22:00"
+      ]
+     ],
+     "sat": [
+      [
+       "08:00",
+       "20:00"
+      ]
+     ],
+     "sun": [
+      [
+       "10:00",
+       "21:00"
+      ]
+     ]
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93435132972166,
+     33.41769226027109
+    ]
+   },
+   "properties": {
+    "id": "dining_010_einsteinbrosbagels",
+    "name": "Einstein Bros. Bagels",
+    "category": "coffee",
+    "building_id": "MU",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "07:00",
+       "14:00"
+      ]
+     ],
+     "tue": [
+      [
+       "07:00",
+       "14:00"
+      ]
+     ],
+     "wed": [
+      [
+       "07:00",
+       "14:00"
+      ]
+     ],
+     "thu": [
+      [
+       "07:00",
+       "14:00"
+      ]
+     ],
+     "fri": [
+      [
+       "07:00",
+       "14:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "14:00"
+      ]
+     ],
+     "sun": [
+      [
+       "10:00",
+       "14:00"
+      ]
+     ]
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93435132972166,
+     33.41769226027109
+    ]
+   },
+   "properties": {
+    "id": "dining_011_rosiesbakery",
+    "name": "Rosie's Bakery",
+    "category": "coffee",
+    "building_id": "MU",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "10:00",
+       "16:00"
+      ]
+     ],
+     "tue": [
+      [
+       "10:00",
+       "16:00"
+      ]
+     ],
+     "wed": [
+      [
+       "10:00",
+       "16:00"
+      ]
+     ],
+     "thu": [
+      [
+       "10:00",
+       "16:00"
+      ]
+     ],
+     "fri": [
+      [
+       "10:00",
+       "16:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93435132972166,
+     33.41769226027109
+    ]
+   },
+   "properties": {
+    "id": "dining_012_shakesmart",
+    "name": "Shake Smart",
+    "category": "coffee",
+    "building_id": "MU",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93435132972166,
+     33.41769226027109
+    ]
+   },
+   "properties": {
+    "id": "dining_013_podmarket",
+    "name": "P.O.D. Market",
+    "category": "food",
+    "building_id": "MU",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "07:00",
+       "22:00"
+      ]
+     ],
+     "tue": [
+      [
+       "07:00",
+       "22:00"
+      ]
+     ],
+     "wed": [
+      [
+       "07:00",
+       "22:00"
+      ]
+     ],
+     "thu": [
+      [
+       "07:00",
+       "22:00"
+      ]
+     ],
+     "fri": [
+      [
+       "07:00",
+       "22:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "22:00"
+      ]
+     ],
+     "sun": [
+      [
+       "10:00",
+       "22:00"
+      ]
+     ]
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93435132972166,
+     33.41769226027109
+    ]
+   },
+   "properties": {
+    "id": "dining_014_pitchforks",
+    "name": "Pitchforks",
+    "category": "food",
+    "building_id": "MU",
+    "building_dist_m": 0,
+    "hours": null,
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.92885798982546,
+     33.41424251963379
+    ]
+   },
+   "properties": {
+    "id": "dining_015_dominos",
+    "name": "Domino's",
+    "category": "food",
+    "building_id": "VDSK",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "10:00",
+       "26:00"
+      ]
+     ],
+     "tue": [
+      [
+       "10:00",
+       "26:00"
+      ]
+     ],
+     "wed": [
+      [
+       "10:00",
+       "26:00"
+      ]
+     ],
+     "thu": [
+      [
+       "10:00",
+       "27:00"
+      ]
+     ],
+     "fri": [
+      [
+       "10:00",
+       "27:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "27:00"
+      ]
+     ],
+     "sun": [
+      [
+       "10:00",
+       "26:00"
+      ]
+     ]
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.92885798982546,
+     33.41424251963379
+    ]
+   },
+   "properties": {
+    "id": "dining_016_jimmyjohns",
+    "name": "Jimmy John's",
+    "category": "food",
+    "building_id": "VDSK",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "10:00",
+       "23:00"
+      ]
+     ],
+     "tue": [
+      [
+       "10:00",
+       "23:00"
+      ]
+     ],
+     "wed": [
+      [
+       "10:00",
+       "23:00"
+      ]
+     ],
+     "thu": [
+      [
+       "10:00",
+       "23:00"
+      ]
+     ],
+     "fri": [
+      [
+       "10:00",
+       "23:00"
+      ]
+     ],
+     "sat": [
+      [
+       "11:00",
+       "23:00"
+      ]
+     ],
+     "sun": [
+      [
+       "11:00",
+       "23:00"
+      ]
+     ]
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.92885798982546,
+     33.41424251963379
+    ]
+   },
+   "properties": {
+    "id": "dining_017_osakagrill",
+    "name": "Osaka Grill",
+    "category": "food",
+    "building_id": "VDSK",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "11:00",
+       "24:00"
+      ]
+     ],
+     "tue": [
+      [
+       "11:00",
+       "24:00"
+      ]
+     ],
+     "wed": [
+      [
+       "11:00",
+       "24:00"
+      ]
+     ],
+     "thu": [
+      [
+       "11:00",
+       "24:00"
+      ]
+     ],
+     "fri": [
+      [
+       "11:00",
+       "24:00"
+      ]
+     ],
+     "sat": [
+      [
+       "11:00",
+       "24:00"
+      ]
+     ],
+     "sun": [
+      [
+       "11:00",
+       "24:00"
+      ]
+     ]
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.92885798982546,
+     33.41424251963379
+    ]
+   },
+   "properties": {
+    "id": "dining_018_spitzmediterranean",
+    "name": "Spitz Mediterranean",
+    "category": "food",
+    "building_id": "VDSK",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "11:00",
+       "25:00"
+      ]
+     ],
+     "tue": [
+      [
+       "11:00",
+       "25:00"
+      ]
+     ],
+     "wed": [
+      [
+       "11:00",
+       "25:00"
+      ]
+     ],
+     "thu": [
+      [
+       "11:00",
+       "25:00"
+      ]
+     ],
+     "fri": [
+      [
+       "11:00",
+       "25:00"
+      ]
+     ],
+     "sat": [
+      [
+       "11:00",
+       "25:00"
+      ]
+     ],
+     "sun": [
+      [
+       "11:00",
+       "25:00"
+      ]
+     ]
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.9295227898481,
+     33.41424164982678
+    ]
+   },
+   "properties": {
+    "id": "dining_019_everbowl",
+    "name": "Everbowl",
+    "category": "food",
+    "building_id": "VDSJ",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "sat": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ],
+     "sun": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ]
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93706728986345,
+     33.42144289988288
+    ]
+   },
+   "properties": {
+    "id": "dining_020_paninicafearchitecturaldesign",
+    "name": "Panini Café Architectural Design",
+    "category": "coffee",
+    "building_id": "CDN",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "15:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.92839324012502,
+     33.419701679880085
+    ]
+   },
+   "properties": {
+    "id": "dining_021_paninicafebiodesign",
+    "name": "Panini Café Bio-Design",
+    "category": "coffee",
+    "building_id": "BDB",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "07:00",
+       "16:00"
+      ]
+     ],
+     "tue": [
+      [
+       "07:00",
+       "16:00"
+      ]
+     ],
+     "wed": [
+      [
+       "07:00",
+       "16:00"
+      ]
+     ],
+     "thu": [
+      [
+       "07:00",
+       "16:00"
+      ]
+     ],
+     "fri": [
+      [
+       "07:00",
+       "16:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93228520995807,
+     33.42322902010743
+    ]
+   },
+   "properties": {
+    "id": "dining_022_tendersloveandchicken",
+    "name": "Tenders Love and Chicken",
+    "category": "food",
+    "building_id": "TKRHD",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "21:30",
+       "24:00"
+      ]
+     ],
+     "tue": [
+      [
+       "21:30",
+       "24:00"
+      ]
+     ],
+     "wed": [
+      [
+       "21:30",
+       "24:00"
+      ]
+     ],
+     "thu": [
+      [
+       "21:30",
+       "24:00"
+      ]
+     ],
+     "fri": [
+      [
+       "20:00",
+       "24:00"
+      ]
+     ],
+     "sat": [
+      [
+       "20:00",
+       "24:00"
+      ]
+     ],
+     "sun": [
+      [
+       "21:00",
+       "24:00"
+      ]
+     ]
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93228520995807,
+     33.42322902010743
+    ]
+   },
+   "properties": {
+    "id": "dining_023_tookerhousepodmarket",
+    "name": "Tooker House P.O.D. Market",
+    "category": "food",
+    "building_id": "TKRHD",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "08:00",
+       "25:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "25:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "25:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "25:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "25:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "25:00"
+      ]
+     ],
+     "sun": [
+      [
+       "10:00",
+       "25:00"
+      ]
+     ]
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93228520995807,
+     33.42322902010743
+    ]
+   },
+   "properties": {
+    "id": "dining_024_tookerhousedining",
+    "name": "Tooker House Dining",
+    "category": "food",
+    "building_id": "TKRHD",
+    "building_dist_m": 0,
+    "hours": null,
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93228520995807,
+     33.42322902010743
+    ]
+   },
+   "properties": {
+    "id": "dining_025_chickinattooker",
+    "name": "Chick-In at Tooker",
+    "category": "food",
+    "building_id": "TKRHD",
+    "building_dist_m": 0,
+    "hours": null,
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93005874989943,
+     33.42246664981325
+    ]
+   },
+   "properties": {
+    "id": "dining_026_manzanitadininghall",
+    "name": "Manzanita Dining Hall",
+    "category": "food",
+    "building_id": "MANZH",
+    "building_dist_m": 0,
+    "hours": null,
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93064659035338,
+     33.419929239787976
+    ]
+   },
+   "properties": {
+    "id": "dining_027_starbucks",
+    "name": "Starbucks",
+    "category": "coffee",
+    "building_id": "NOBLE",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "08:00",
+       "21:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "21:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "21:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "21:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93384093033342,
+     33.41654800030167
+    ]
+   },
+   "properties": {
+    "id": "dining_028_starbucks",
+    "name": "Starbucks",
+    "category": "coffee",
+    "building_id": "BAC",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "07:30",
+       "17:00"
+      ]
+     ],
+     "tue": [
+      [
+       "07:30",
+       "17:00"
+      ]
+     ],
+     "wed": [
+      [
+       "07:30",
+       "17:00"
+      ]
+     ],
+     "thu": [
+      [
+       "07:30",
+       "17:00"
+      ]
+     ],
+     "fri": [
+      [
+       "07:30",
+       "14:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93203966984821,
+     33.42249344032758
+    ]
+   },
+   "properties": {
+    "id": "dining_029_starbucks",
+    "name": "Starbucks",
+    "category": "coffee",
+    "building_id": "PVE",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "07:30",
+       "19:00"
+      ]
+     ],
+     "tue": [
+      [
+       "07:30",
+       "19:00"
+      ]
+     ],
+     "wed": [
+      [
+       "07:30",
+       "19:00"
+      ]
+     ],
+     "thu": [
+      [
+       "07:30",
+       "19:00"
+      ]
+     ],
+     "fri": [
+      [
+       "07:30",
+       "19:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "16:00"
+      ]
+     ],
+     "sun": [
+      [
+       "10:00",
+       "16:00"
+      ]
+     ]
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93453106015214,
+     33.42092045004965
+    ]
+   },
+   "properties": {
+    "id": "dining_030_cartelcoffee",
+    "name": "Cartel Coffee",
+    "category": "coffee",
+    "building_id": "DH",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "15:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93183360979677,
+     33.41778584998893
+    ]
+   },
+   "properties": {
+    "id": "dining_031_cartelcoffee",
+    "name": "Cartel Coffee",
+    "category": "coffee",
+    "building_id": "BKSTR",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "09:00",
+       "16:00"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "16:00"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "16:00"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "16:00"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "16:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93183360979677,
+     33.41778584998893
+    ]
+   },
+   "properties": {
+    "id": "dining_032_marketplacebookstorepodmarket",
+    "name": "Marketplace Bookstore P.O.D. Market",
+    "category": "food",
+    "building_id": "BKSTR",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "09:00",
+       "16:00"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "16:00"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "16:00"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "16:00"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "16:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.92943980977036,
+     33.41783682008603
+    ]
+   },
+   "properties": {
+    "id": "dining_033_dreamcatchercoffee",
+    "name": "Dreamcatcher Coffee",
+    "category": "coffee",
+    "building_id": "ARM",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "08:00",
+       "16:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "16:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "16:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "16:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "14:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93185343022519,
+     33.420456700367154
+    ]
+   },
+   "properties": {
+    "id": "dining_034_crepeclub",
+    "name": "Crepe Club",
+    "category": "coffee",
+    "building_id": "TYLER",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "15:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.9348489101508,
+     33.419013289907916
+    ]
+   },
+   "properties": {
+    "id": "dining_035_crepeclubathayden",
+    "name": "Crepe Club at Hayden",
+    "category": "coffee",
+    "building_id": "LIB",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "17:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "15:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "source": "asu_dining"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93242563011172,
+     33.415447850113885
+    ]
+   },
+   "properties": {
+    "id": "dining_036_shakesmart",
+    "name": "Shake Smart",
+    "category": "coffee",
+    "building_id": "SDFCT",
+    "building_dist_m": 0,
+    "hours": {
+     "mon": [
+      [
+       "07:00",
+       "22:00"
+      ]
+     ],
+     "tue": [
+      [
+       "07:00",
+       "22:00"
+      ]
+     ],
+     "wed": [
+      [
+       "07:00",
+       "22:00"
+      ]
+     ],
+     "thu": [
+      [
+       "07:00",
+       "22:00"
+      ]
+     ],
+     "fri": [
+      [
+       "07:00",
+       "21:00"
+      ]
+     ],
+     "sat": [
+      [
+       "10:00",
+       "20:00"
+      ]
+     ],
+     "sun": [
+      [
+       "10:00",
+       "20:00"
+      ]
+     ]
+    },
+    "source": "asu_dining"
+   }
+  }
+ ]
+}
